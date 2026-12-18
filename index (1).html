@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Equipo UX Flow 2027: lo que construimos juntos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
+<style>
+html,body{margin:0;height:100%;background:#0d0b14;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center}
+#stage section{position:absolute;inset:0;width:1920px;height:1080px;display:none;overflow:hidden}
+#stage section.on{display:flex}
+#ui{position:fixed;bottom:12px;left:0;right:0;text-align:center;font:14px Inter,Arial,sans-serif;color:#9a94b5;z-index:9}
+#ui button{background:#2D2842;color:#FBF8F2;border:0;border-radius:8px;padding:8px 14px;margin:0 6px;cursor:pointer;font-size:14px}
+section{padding:128px;background:#FBF8F2;color:#1F1B2D;font-family:'Inter',Arial,sans-serif;display:flex;flex-direction:column;box-sizing:border-box}
+section h1,section h2,section h3{font-family:'Space Grotesk',Arial,sans-serif;margin:0;font-weight:700;color:#1F1B2D}
+section p{margin:0}
+section.dark{background:#1F1B2D;color:#FBF8F2}
+section.dark h1,section.dark h2,section.dark h3{color:#FBF8F2}
+
+.eyebrow{font-size:24px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#5B3FD1;margin-bottom:20px}
+.dark .eyebrow{color:#FFD95A}
+.h2{font-size:64px;line-height:1.1;margin-bottom:48px}
+.h3{font-size:40px;line-height:1.15}
+.body{font-size:28px;line-height:1.35;color:#4A4560}
+.dark .body{color:#D6D1E6}
+.small{font-size:24px;line-height:1.35;color:#4A4560}
+.dark .small{color:#D6D1E6}
+
+.row{display:flex;gap:32px}
+.row .card{flex:1}
+.col{display:flex;flex-direction:column;gap:32px}
+.card{background:#FFFFFF;border:2px solid #E6DFD2;border-radius:24px;padding:36px;box-sizing:border-box;display:flex;flex-direction:column;gap:16px}
+.dark .card{background:#2D2842;border-color:#3E3860}
+.chip{width:56px;height:56px;border-radius:28px;background:#5B3FD1;color:#FFFFFF;font-family:'Space Grotesk',Arial,sans-serif;font-size:28px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.tag{align-self:flex-start;background:#FFD95A;color:#1F1B2D;font-size:24px;font-weight:600;border-radius:12px;padding:8px 18px}
+.label{font-size:24px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#5B3FD1}
+.dark .label{color:#FFD95A}
+.list{margin:0;padding-left:32px;font-size:28px;line-height:1.35;color:#4A4560}
+.list li{margin-bottom:14px}
+
+.cover{justify-content:center}
+.cover .title{font-size:144px;line-height:1.02;width:1000px;margin-bottom:40px}
+.cover .lead{width:900px}
+.note{position:absolute;width:440px;height:240px;border-radius:12px;padding:32px;box-sizing:border-box;box-shadow:0 12px 24px rgba(0,0,0,.25)}
+.notetxt{font-family:'Space Grotesk',Arial,sans-serif;font-size:40px;font-weight:700;line-height:1.1;color:#1F1B2D}
+.n-pink{left:1240px;top:140px;transform:rotate(-5deg);background:#FFA8DB}
+.n-blue{left:1340px;top:430px;transform:rotate(4deg);background:#A8DAFF}
+.n-green{left:1220px;top:720px;transform:rotate(-3deg);background:#B3EFBD}
+
+.big{font-family:'Space Grotesk',Arial,sans-serif;font-size:144px;line-height:1;font-weight:700;color:#5B3FD1}
+
+.split{flex-direction:row;gap:96px}
+.side{width:520px;display:flex;flex-direction:column}
+.rows{flex:1;display:flex;flex-direction:column;gap:28px}
+.item{display:flex;flex-direction:column;gap:6px}
+.side .name{font-size:96px;line-height:1;margin-bottom:32px}
+.hrow{display:flex;gap:48px;align-items:center;padding:20px 0;border-bottom:2px solid #E6DFD2}
+.hrow h3{width:440px;flex:none}
+.warn{background:#FFD95A;color:#1F1B2D;border-radius:16px;padding:24px;box-sizing:border-box;font-size:24px;line-height:1.35;margin-top:32px}
+
+</style></head><body>
+<div id="stage">
+<section id="cover" class="dark cover" data-transition="fade">
+<p class="eyebrow">Dinámica de equipo · Diciembre 2026</p>
+<h1 class="title">Equipo UX Flow 2027</h1>
+<p class="body lead">Lo que construimos juntos: fichas, combos y principios para el primer semestre.</p>
+<div class="note n-pink"><p class="notetxt">Me copa</p></div>
+<div class="note n-blue"><p class="notetxt">Puedo ayudar con</p></div>
+<div class="note n-green"><p class="notetxt">Quiero sumar</p></div>
+
+</section>
+
+<section id="hicimos">
+<p class="eyebrow">La dinámica</p>
+<h2 class="h2">¿Qué equipo queremos ser en 2027 y qué hacemos para construirlo?</h2>
+<div class="row">
+<div class="card"><div class="chip">1</div><h3 class="h3">Fichas</h3><p class="body">¿Qué me copa y en qué puedo ayudar?</p></div>
+<div class="card"><div class="chip">2</div><h3 class="h3">Combos</h3><p class="body">¿Qué podemos hacer juntos que solos no podríamos?</p></div>
+<div class="card"><div class="chip">3</div><h3 class="h3">Principios</h3><p class="body">¿Cómo queremos trabajar para que pase?</p></div>
+<div class="card"><div class="chip">4</div><h3 class="h3">Cierre</h3><p class="body">En 2027 yo aporto al equipo con…</p></div>
+</div>
+<p class="body" style="margin-top:48px">Miramos hacia adelante y hacia adentro: no fue una retro, ni una evaluación, ni un pedido a otros equipos.</p>
+
+</section>
+
+<section id="fichas-temas">
+<p class="eyebrow">Paso 1 · Fichas</p>
+<h2 class="h2">Tres temas se repiten en lo que queremos sumar</h2>
+<div class="row">
+<div class="card"><p class="big">5</p><h3 class="h3">IA y agentes</h3><p class="body">Agentes, procesos automatizados y acceso a la información con IA.</p></div>
+<div class="card"><p class="big">5</p><h3 class="h3">Métricas</h3><p class="body">Entenderlas, leerlas con más periodicidad, armar tableros y aplicarlas a las experiencias.</p></div>
+<div class="card"><p class="big">3</p><h3 class="h3">Motion</h3><p class="body">Microinteracciones y animaciones, con interés en nuevos dispositivos.</p></div>
+</div>
+<p class="body" style="margin-top:48px" data-fit="shrink">Cantidad de personas que lo pusieron en “Quiero sumar”.<br><br><b>También aparecen handoff a desarrollo, Design System, procesos y conocer mejor la organización.</b></p>
+
+</section>
+
+<section id="fichas-equipo">
+<p class="eyebrow">Paso 1 · Fichas</p>
+<h2 class="h2">Sabemos a quién pedirle ayuda y qué nos mueve</h2>
+<div class="row">
+<div class="card"><p class="label">Puedo ayudar con</p>
+<ul class="list">
+<li>Ordenar y presentar ideas (5 personas)</li>
+<li>Dar una mirada crítica, opinar o destrabar (5 personas)</li>
+<li>Research y métricas de experiencia: Qualtrics, CES y CSAT</li>
+<li>Design System y herramientas de IA: Claude Code, Claude Design y Lovable</li>
+</ul></div>
+<div class="card"><p class="label">Me copa</p>
+<ul class="list">
+<li>Trabajar en equipo y construir ideas en conjunto: lo que más se repite</li>
+<li>Compartir procesos y aprender cosas nuevas</li>
+<li>Ir al detalle, darle sentido a las cosas y buscar patrones</li>
+</ul></div>
+</div>
+
+</section>
+
+<section id="combos" class="dark">
+<p class="eyebrow">Paso 2 · Combos</p>
+<h2 class="h2">Tres combos para probar entre enero y julio</h2>
+<div class="row">
+<div class="card"><p class="label">Combo 1</p><h3 class="h3">AlejandrIA</h3><p class="body">Una nueva forma de mostrar la información disponible.</p><p class="small">Rodrigo, Dani, Montse, Leo y Luana</p></div>
+<div class="card"><p class="label">Combo 2</p><h3 class="h3">IA veremos</h3><p class="body">Un asistente o agente en Quick con la información base del equipo.</p><p class="small">Rochi, Maga y Agus</p></div>
+<div class="card"><p class="label">Combo 3</p><h3 class="h3">MotionArte</h3><p class="body">IA en motion: un proceso y artefactos para animar con más facilidad.</p><p class="small">Tato, Luana, Sofi, Ro y Ani</p></div>
+</div>
+<p class="body" style="margin-top:48px">Surgen a partir del match entre las fichas de interés.</p>
+
+</section>
+
+<section id="combo-1" class="split">
+<div class="side">
+<p class="eyebrow">Combo 1</p>
+<h2 class="name">AlejandrIA</h2>
+<p class="body">Rodrigo, Dani, Montse, Leo y Luana</p>
+</div>
+<div class="rows">
+<div class="item"><p class="label">Probamos</p><p class="body">Una nueva forma de mostrar la información disponible: one slide, web page, tablero, etc.</p></div>
+<div class="item"><p class="label">Para que el equipo</p><p class="body">Pueda encontrar, entender, usar y resaltar la información, y defender propuestas con datos.</p></div>
+<div class="item"><p class="label">Sabemos que funcionó si</p><p class="body">Alguien del equipo lo usa en su proceso de trabajo, o un PO nos lo pide en algún proyecto.</p></div>
+<div class="item"><p class="label">Primer paso en enero</p><p class="body">Tomar un proyecto terminado y armar un primer prototipo.</p></div>
+<div class="item"><p class="label">Desbloqueamos</p><p class="body">Facilidad de acceso y entendimiento, storytelling de datos e información, y propuestas basadas en métricas.</p></div>
+</div>
+
+</section>
+
+<section id="combo-2" class="split">
+<div class="side">
+<p class="eyebrow">Combo 2</p>
+<h2 class="name">IA veremos</h2>
+<p class="body">Rochi, Maga y Agus</p>
+</div>
+<div class="rows">
+<div class="item"><p class="label">Probamos</p><p class="body">Un asistente o agente en Quick con la información base que tenemos que tener como equipo, más un tutorial para armar otros.</p></div>
+<div class="item"><p class="label">Para que el equipo</p><p class="body">Tenga toda la información de UX en un mismo lugar, sin pedirla a los compañeros ni buscarla en las distintas plataformas.</p></div>
+<div class="item"><p class="label">Sabemos que funcionó si</p><p class="body">Mejoramos nuestros procesos y entregables, y todo el equipo lo usa y le encuentra valor.</p></div>
+<div class="item"><p class="label">Primer paso en enero</p><p class="body">Juntar toda la información y el contexto base del equipo.</p></div>
+<div class="item"><p class="label">Desbloqueamos</p><p class="body">La incertidumbre de no saber cómo crear un agente.</p></div>
+</div>
+
+</section>
+
+<section id="combo-3" class="split">
+<div class="side">
+<p class="eyebrow">Combo 3</p>
+<h2 class="name" style="width:547px;box-sizing:border-box">MotionArte</h2>
+<p class="body">Tato, Luana, Sofi, Ro y Ani</p>
+<p class="body" style="margin-top:16px">Lo hacemos entre Product designer, Design Ops y Host.</p>
+<p class="warn" style="background:#ffd95aa6">Tiene más consideración y dependencia de externo a equipo (Host y desarrollo). Puertas adentro, el foco también es aprender nuevas herramientas, factibilidades técnicas, etc.</p>
+</div>
+<div class="rows">
+<div class="item"><p class="label">Probamos</p><p class="body">IA en motion: priorizar la app por versatilidad, escalar a los dispositivos más complejos y usar Lottie.</p></div>
+<div class="item"><p class="label">Para que el equipo</p><p class="body">Tenga un proceso y artefactos para generar animaciones con más facilidad, más valor para el producto y un código más fiel.</p></div>
+<div class="item"><p class="label">Sabemos que funcionó si</p><p class="body">Host lo toma y llega a producción.</p></div>
+<div class="item"><p class="label">Primer paso en enero</p><p class="body">Investigar las posibilidades de cada tecnología y conversar con desarrollo sobre viabilidad, para armar un roadmap.</p></div>
+<div class="item"><p class="label">Desbloqueamos</p><p class="body">Desafiarnos frente a la IA y a Kiro, y tener una app más robusta y fluida.</p></div>
+</div>
+
+</section>
+
+<section id="principios" class="dark">
+<p class="eyebrow">Principios</p>
+<h2 class="h2" style="margin-bottom:36px">Para que esto pase, el equipo tiene que…</h2>
+<div class="col">
+<div class="row">
+<div class="card"><p class="tag">Dedicarle tiempo</p><p class="body">Nosotrxs reservamos, priorizamos y respetamos el tiempo del equipo para estas iniciativas, también al planificar el Q de los distintos streams.</p></div>
+<div class="card"><p class="tag">Investigar, hacer, pensar</p><p class="body">Nosotrxs investigamos, nos hacemos preguntas y estudiamos cómo se resuelve hoy y cuáles son sus límites técnicos, y nos capacitamos para hacerlo bien.</p></div>
+</div>
+<div class="row">
+<div class="card"><div style="display:flex;gap:12px;flex-wrap:wrap"><p class="tag">Planificarlo, formalizarlo</p><p class="tag" style="background:#5B3FD1;color:#FFFFFF">Foco inicial de Achu</p></div><p class="body">Nosotrxs planificamos y formalizamos cada iniciativa según el tiempo y los recursos que tenemos, somos flexibles a los cambios y insistimos para sostenerla.</p></div>
+<div class="card"><p class="tag">Compartirlo</p><p class="body">Nosotrxs compartimos lo que aprendemos, lo ponemos en común y lo evaluamos contra los resultados.</p></div>
+</div>
+</div>
+
+</section>
+
+<section id="a-quien">
+<p class="eyebrow">Cierre · En 2027 yo aporto al equipo con…</p>
+<h2 class="h2" style="margin-bottom:40px">🙋 A quién ir a buscar según el tema</h2>
+<div class="row">
+<div class="col" style="flex:1">
+<div class="item"><p class="label">IA</p><p class="body">Maga, Luana, Ro y Tato</p></div>
+<div class="item"><p class="label">Challengear y cuestionar las iniciativas</p><p class="body">Ani, Rochi y Ro</p></div>
+<div class="item"><p class="label">Mirada colaborativa y trabajo en equipo</p><p class="body">Agus, Ani, Montse y Luana</p></div>
+<div class="item"><p class="label">Destrabar bloqueos y definiciones difíciles</p><p class="body">Leo y Luana</p></div>
+</div>
+<div class="col" style="flex:1">
+<div class="item"><p class="label">Ordenar ideas para presentarlas y dar feedback</p><p class="body">Sofi</p></div>
+<div class="item"><p class="label">Arrancar desde la hoja en blanco</p><p class="body">Rodrigo</p></div>
+<div class="item"><p class="label">Conocimiento puntual</p><p class="body">Contenido: Montse. Design System: Luana. CES: Dani</p></div>
+<div class="item"><p class="label">Clima: compañerismo, humor, mates y juegos</p><p class="body">Tato, Luana, Leo, Dani, Ani, Maga y Sofi</p></div>
+</div>
+</div>
+<p class="tag" style="margin-top:32px;width:754px;min-height:64px;font-family:'Space Grotesk', Arial, sans-serif;font-size:40px;font-weight:700;font-style:normal;line-height:1.15;letter-spacing:0;text-transform:none;transform:translate(995px, 270px);box-sizing:border-box;flex:0 0 auto">🔎 ¡Buscame si necesitás una mano!</p>
+
+</section>
+
+<section id="a-quien-detalle" style="padding:56px 80px">
+<h2 class="h2" style="font-size:48px;margin-bottom:24px">En 2027 yo aporto al equipo con…</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px">
+<div class="card" style="padding:20px;gap:6px;transform:translate(0, 32px)"><p class="label">Agus</p><p class="small" style="color:#1F1B2D">Mirada colaborativa y tiempo de exploración en conjunto en iniciativas que requieran objetividad y creatividad.</p></div>
+<div class="card" style="padding:20px;gap:6px;transform:translate(0, 32px)"><p class="label">Ani</p><p class="small" style="color:#1F1B2D">Opiniones si se las piden, mirada colaborativa, challengear lo que se plantee, y budín o galletitas los días de oficina.</p></div>
+<div class="card" style="padding:20px;gap:6px;transform:translate(0, 32px)"><p class="label">Tato</p><p class="small" style="color:#1F1B2D">Compañerismo, cercanía e IA.</p></div>
+<div class="card" style="padding:20px;gap:6px;transform:translate(0, 32px)"><p class="label">Sofi</p><p class="small" style="color:#1F1B2D">Ordenar ideas para presentarlas, feedback constructivo y colaboración en jornadas con buena onda.</p></div>
+<div class="card" style="padding:20px;gap:6px;transform:translate(0, 32px)"><p class="label">Rochi</p><p class="small" style="color:#1F1B2D">Challengear más las iniciativas.</p></div>
+<div class="card" style="padding:20px;gap:6px;transform:translate(0, 32px)"><p class="label">Montse</p><p class="small" style="color:#1F1B2D">Trabajo colaborativo, buenas prácticas de contenido y recomendaciones de libros.</p></div>
+<div class="card" style="padding:20px;gap:6px;transform:translate(0, 32px)"><p class="label">Luana</p><p class="small" style="color:#1F1B2D">Conocimiento en IA, empatía para dialogar y negociar definiciones difíciles, buenas prácticas con el Design System, trabajo en equipo y momentos divertidos.</p></div>
+<div class="card" style="padding:20px;gap:6px;transform:translate(0, 32px)"><p class="label">Leo</p><p class="small" style="color:#1F1B2D">Ayuda para resolver bloqueos, nuevas ideas, desarmar y dar de nuevo, estrategias para destrabar charlas y escucha para descargar. Más mates y chistes.</p></div>
+<div class="card" style="padding:20px;gap:6px;transform:translate(0, 32px)"><p class="label">Maga</p><p class="small" style="color:#1F1B2D">Construir herramientas de IA que ayuden en los procesos, y juegos de mesa en algún UX lab.</p></div>
+<div class="card" style="padding:20px;gap:6px;transform:translate(0, 32px)"><p class="label">Dani</p><p class="small" style="color:#1F1B2D">Entendimiento del CES, mate en cualquier ratito, y juegos de mesa y consola.</p></div>
+<div class="card" style="padding:20px;gap:6px;transform:translate(0, 32px)"><p class="label">Ro</p><p class="small" style="color:#1F1B2D">Su mirada, challengear, idear, y conocimiento sobre procesos e IA.</p></div>
+<div class="card" style="padding:20px;gap:6px;transform:translate(0, 32px)"><p class="label">Rodrigo</p><p class="small" style="color:#1F1B2D">La adrenalina inicial de planificar e idear tareas cuando hay hoja en blanco.</p></div>
+</div>
+
+</section>
+
+<section id="hilo">
+<p class="eyebrow">El hilo</p>
+<h2 class="h2">Lo que se repite en todo el encuentro</h2>
+<div class="hrow"><h3 class="h3">IA</h3><p class="body">5 personas quieren sumarla, está en 2 de los 3 combos y 4 también en el cierre.</p></div>
+<div class="hrow"><h3 class="h3">Métricas</h3><p class="body">5 personas quieren sumarlas y el combo 1 las usa para mostrar mejor la información.</p></div>
+<div class="hrow"><h3 class="h3">Motion</h3><p class="body">3 fichas y el combo 3.</p></div>
+<div class="hrow"><h3 class="h3">Tiempo protegido</h3><p class="body">Es el primer principio que puso el equipo para que todo esto pase.</p></div>
+<div class="hrow"><h3 class="h3">Compañerismo</h3><p class="body">Aparece en el cierre como parte de lo que cada uno aporta.</p></div>
+
+</section>
+
+<section id="sigue" class="dark">
+<p class="eyebrow">Qué sigue</p>
+<h2 class="h2">Los primeros pasos de enero</h2>
+<div class="row">
+<div class="card"><p class="label">Combo 1 · AlejandrIA</p><p class="body">Tomar un proyecto terminado y armar un primer prototipo.</p></div>
+<div class="card"><p class="label">Combo 2 · IA veremos</p><p class="body">Juntar toda la información y el contexto base del equipo.</p></div>
+<div class="card"><p class="label">Combo 3 · MotionArte</p><p class="body">Investigar las posibilidades de cada tecnología y conversar con desarrollo sobre viabilidad, para armar un roadmap.</p></div>
+</div>
+<p class="body" style="margin-top:48px">Falta definir responsable y fecha para cada primer paso.</p>
+
+</section>
+
+<section id="cierre" class="dark cover" data-transition="fade">
+<p class="eyebrow">Hacia 2027</p>
+<h1 class="title">Ganas de probar, aprender y compartir</h1>
+<p class="body lead">Tres combos, cuatro principios y un equipo que se eligió para construir juntos. Gracias por el tiempo y las ideas.</p>
+<div class="note n-pink"><p class="notetxt">3 combos para probar</p></div>
+<div class="note n-blue"><p class="notetxt">4 principios para sostener</p></div>
+<div class="note n-green"><p class="notetxt">12 personas, un mismo equipo</p></div>
+
+</section>
+
+</div>
+<div id="ui"><button id="p">←</button><span id="n"></span><button id="x">→</button></div>
+<script>
+const S=[...document.querySelectorAll('#stage section')];let i=0;
+const h=parseInt(location.hash.slice(1))||1;i=Math.min(Math.max(h-1,0),S.length-1);
+function fit(){const k=Math.min(innerWidth/1920,(innerHeight-44)/1080);document.getElementById('stage').style.transform='translate(-50%,-50%) scale('+k+')'}
+function show(n){i=Math.min(Math.max(n,0),S.length-1);S.forEach((s,j)=>s.classList.toggle('on',j===i));document.getElementById('n').textContent=(i+1)+' / '+S.length;history.replaceState(null,'','#'+(i+1))}
+addEventListener('resize',fit);
+addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();show(i+1)}if(['ArrowLeft','PageUp','Backspace'].includes(e.key))show(i-1)});
+document.getElementById('p').onclick=()=>show(i-1);document.getElementById('x').onclick=()=>show(i+1);
+let sx=null;addEventListener('touchstart',e=>sx=e.touches[0].clientX);addEventListener('touchend',e=>{if(sx===null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(i+(d<0?1:-1));sx=null});
+fit();show(i);
+</script></body></html>
